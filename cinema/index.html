@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Назавжди» — прем'єра 19.06.2027</title>
+<meta name="description" content="Анна і Марк запрошують на прем'єру. 19 червня 2027.">
+<meta property="og:title" content="«Назавжди» — прем'єра 19.06.2027">
+<meta property="og:description" content="У головних ролях: Анна і Марк. У ролях другого плану: ви.">
+<meta property="og:image" content="../assets/photos/blur-walk-h-sm.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-locked">
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ FILM LEADER ============ -->
+<div class="leader" id="leader">
+  <button class="leader__start" id="start">
+    <span class="leader__start-ring"></span>
+    <span class="leader__start-label">Почати сеанс</span>
+  </button>
+  <div class="leader__count" aria-hidden="true">
+    <div class="leader__sweep"></div>
+    <i class="leader__h"></i><i class="leader__v"></i>
+    <div class="leader__ring leader__ring--1"></div>
+    <div class="leader__ring leader__ring--2"></div>
+    <span class="leader__num" id="leaderNum">5</span>
+  </div>
+  <p class="leader__meta">НАЗАВЖДИ · 35 ММ · 2027</p>
+</div>
+
+<button class="skip" id="skip">Пропустити ▸▸</button>
+
+<!-- HUD -->
+<div class="hud" aria-hidden="true">
+  <span class="hud__rec"><i></i> REC</span>
+  <span class="hud__tc" id="timecode">00:00:00:00</span>
+</div>
+
+<main>
+
+  <!-- ============ OPENING TITLES ============ -->
+  <section class="opening" id="opening">
+    <div class="opening__bg"><img src="../assets/photos/blur-walk-h.jpg" alt=""></div>
+    <div class="bars"><i></i><i></i></div>
+    <p class="op-line op-1">Анна і Марк<br><span>представляють</span></p>
+    <p class="op-line op-2">фільм про любов, віру<br>і двох людей, які знайшли одне одного</p>
+    <div class="opening__title">
+      <h1 class="title-word" aria-label="Назавжди"><span>Н</span><span>А</span><span>З</span><span>А</span><span>В</span><span>Ж</span><span>Д</span><span>И</span></h1>
+      <p class="opening__sub">Прем'єра — 19 червня 2027</p>
+    </div>
+    <p class="opening__scroll">гортайте, щоб дивитись далі</p>
+  </section>
+
+  <!-- ============ SCENES with subtitles (pinned) ============ -->
+  <section class="scenes" id="scenes">
+    <div class="scenes__frame">
+      <figure class="scene is-active"><img src="../assets/photos/portrait-gaze.jpg" alt=""></figure>
+      <figure class="scene"><img src="../assets/photos/hands-touch-h.jpg" alt=""></figure>
+      <figure class="scene"><img src="../assets/photos/walk-away.jpg" alt=""></figure>
+      <div class="bars bars--thin"><i></i><i></i></div>
+      <div class="scenes__label"><span id="sceneNo">СЦЕНА 01</span><span id="sceneName">ЗУСТРІЧ</span></div>
+      <div class="subs">
+        <p class="sub is-active">Кажуть, що найважливіші історії починаються тихо.</p>
+        <p class="sub">Одним поглядом. Одним дотиком. Одним «давай разом».</p>
+        <p class="sub">А потім ти розумієш: далі — тільки удвох.</p>
+      </div>
+      <div class="scenes__progress"><i id="scenesBar"></i></div>
+    </div>
+  </section>
+
+  <!-- ============ POSTER / BILLING ============ -->
+  <section class="poster">
+    <div class="poster__inner">
+      <p class="mono reveal">Офіційне запрошення · Кіностудія «Двоє»</p>
+      <div class="poster__stars reveal">
+        <div><span class="mono">У головних ролях</span><strong>Анна</strong></div>
+        <div class="poster__amp">&</div>
+        <div><span class="mono">&nbsp;</span><strong>Марк</strong></div>
+      </div>
+      <p class="poster__also reveal">У ролях другого плану — <em>ви</em>, наші рідні та друзі. Без вас цей фільм не відбудеться.</p>
+      <div class="poster__date reveal">
+        <span>Субота</span>
+        <strong>19.06.27</strong>
+        <span>13:00</span>
+      </div>
+      <p class="billing reveal">РЕЖИСЕРИ АННА І МАРК · СЦЕНАРІЙ НАПИСАНИЙ НА НЕБЕСАХ · ОПЕРАТОР ДРУГА СТОРОНА ОБ'ЄКТИВА · МУЗИКА ВАШ СМІХ · ХУДОЖНИК ПО КОСТЮМАХ ВИ САМІ · ПРОДЮСЕРИ НАШІ БАТЬКИ · ЗА УЧАСТІ ВСІХ, КОГО МИ ЛЮБИМО · ТРИВАЛІСТЬ ОДИН ДЕНЬ І ВСЕ ЖИТТЯ</p>
+      <p class="rating reveal"><b>0+</b> для всієї родини</p>
+    </div>
+  </section>
+
+  <!-- ============ FILM STRIP (horizontal) ============ -->
+  <section class="strip" id="strip">
+    <div class="strip__head">
+      <p class="mono">Кадри зі зйомок</p>
+      <h2 class="h2">Робочі матеріали</h2>
+    </div>
+    <div class="film" id="film">
+      <div class="film__edge film__edge--top"><span>ANNA&MARK 5219 ▸ 19 ▸ KYIV ▸ 06 ▸ 2027 ▸</span></div>
+      <div class="film__frames">
+        <figure><img src="../assets/photos/blur-walk-v-sm.jpg" alt="" loading="lazy"><figcaption>12A</figcaption></figure>
+        <figure><img src="../assets/photos/hands-reach-bw-sm.jpg" alt="" loading="lazy"><figcaption>13</figcaption></figure>
+        <figure><img src="../assets/photos/portrait-camera-sm.jpg" alt="" loading="lazy"><figcaption>13A</figcaption></figure>
+        <figure><img src="../assets/photos/hands-arm-sm.jpg" alt="" loading="lazy"><figcaption>14</figcaption></figure>
+        <figure><img src="../assets/photos/walk-together-sm.jpg" alt="" loading="lazy"><figcaption>14A</figcaption></figure>
+        <figure><img src="../assets/photos/blur-walk-v-bw-sm.jpg" alt="" loading="lazy"><figcaption>15</figcaption></figure>
+        <figure><img src="../assets/photos/hands-touch-v-sm.jpg" alt="" loading="lazy"><figcaption>15A</figcaption></figure>
+        <figure><img src="../assets/photos/portrait-gaze-bw-sm.jpg" alt="" loading="lazy"><figcaption>16</figcaption></figure>
+      </div>
+      <div class="film__edge film__edge--bottom"><span>▸ 19 ▸ 06 ▸ 2027 ▸ НАЗАВЖДИ ▸ KODAK-ЛЮБОВ 400 ▸</span></div>
+    </div>
+  </section>
+
+  <!-- ============ SCHEDULE ============ -->
+  <section class="sessions">
+    <p class="mono reveal">Розклад сеансів · 19 червня</p>
+    <h2 class="h2 reveal">Програма</h2>
+    <ul class="sessions__list">
+      <li class="reveal"><time>13:00</time><div><h3>Вінчання</h3><p>Зал 1 · Церква Святої Трійці</p></div><span class="tag">головна сцена</span></li>
+      <li class="reveal"><time>15:00</time><div><h3>Привітання і фото</h3><p>Зал 1 · подвір'я церкви</p></div><span class="tag">за лаштунками</span></li>
+      <li class="reveal"><time>17:00</time><div><h3>Святкова вечеря</h3><p>Зал 2 · ресторан «Білий сад»</p></div><span class="tag">банкет</span></li>
+      <li class="reveal"><time>20:00</time><div><h3>Перший танець і торт</h3><p>Зал 2 · тераса</p></div><span class="tag">кульмінація</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ FLIP COUNTDOWN ============ -->
+  <section class="board">
+    <p class="mono reveal">До початку сеансу</p>
+    <div class="flips reveal" id="flips">
+      <div class="flip-unit"><div class="flip" data-unit="days"></div><span>днів</span></div>
+      <div class="flip-unit"><div class="flip" data-unit="hours"></div><span>годин</span></div>
+      <div class="flip-unit"><div class="flip" data-unit="minutes"></div><span>хвилин</span></div>
+      <div class="flip-unit"><div class="flip" data-unit="seconds"></div><span>секунд</span></div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATIONS ============ -->
+  <section class="halls">
+    <div class="halls__img reveal"><img src="../assets/photos/walk-together.jpg" alt="" loading="lazy"></div>
+    <div class="halls__text">
+      <p class="mono reveal">Локації зйомок</p>
+      <h2 class="h2 reveal">Де дивитись</h2>
+      <div class="hall reveal">
+        <span class="hall__n">Зал 1</span>
+        <h3>Церква Святої Трійці</h3>
+        <p>вул. Соборна, 1, Київ</p>
+        <a href="https://maps.google.com/?q=Kyiv" target="_blank" rel="noopener">Прокласти маршрут ↗</a>
+      </div>
+      <div class="hall reveal">
+        <span class="hall__n">Зал 2</span>
+        <h3>Ресторан «Білий сад»</h3>
+        <p>вул. Паркова, 12, Київ</p>
+        <a href="https://maps.google.com/?q=Kyiv" target="_blank" rel="noopener">Прокласти маршрут ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COSTUMES ============ -->
+  <section class="costumes">
+    <p class="mono reveal">Костюмерна</p>
+    <h2 class="h2 reveal">Дрес-код</h2>
+    <p class="lead reveal">Класичне кіно: чорне, графітове, кремове, глибокий бордо. Білий залишаємо головній героїні.</p>
+    <div class="reels reveal">
+      <div class="reel" style="--c:#111"><span>чорний</span></div>
+      <div class="reel" style="--c:#3b3a38"><span>графіт</span></div>
+      <div class="reel" style="--c:#e9dfcc"><span>крем</span></div>
+      <div class="reel" style="--c:#6e1f24"><span>бордо</span></div>
+    </div>
+  </section>
+
+  <!-- ============ TICKET RSVP ============ -->
+  <section class="rsvp" id="rsvp">
+    <p class="mono reveal">Бронювання місць · до 1 травня 2027</p>
+    <h2 class="h2 reveal">Ваш квиток</h2>
+
+    <form class="ticket reveal" id="ticket">
+      <div class="ticket__main">
+        <div class="ticket__top">
+          <span class="mono">Кіностудія «Двоє»</span>
+          <span class="mono">№ 190627</span>
+        </div>
+        <p class="ticket__film">НАЗАВЖДИ</p>
+        <div class="ticket__fields">
+          <label><span>Гість</span><input name="name" required placeholder="Ім'я та прізвище" autocomplete="name"></label>
+          <label><span>Місць</span>
+            <select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+          </label>
+        </div>
+        <div class="ticket__choice" role="radiogroup" aria-label="Присутність">
+          <label><input type="radio" name="attend" value="yes" required><span>Буду на прем'єрі</span></label>
+          <label><input type="radio" name="attend" value="no"><span>Не зможу прийти</span></label>
+        </div>
+        <label class="ticket__note"><span>Побажання</span><input name="note" placeholder="Алергії, пісня для танцполу…"></label>
+        <div class="stamp" aria-hidden="true">Допущено</div>
+        <p class="ticket__thanks" hidden>Дякуємо! Ваше місце: ряд 1, місце ♥</p>
+      </div>
+      <div class="ticket__stub">
+        <span class="mono">19.06.27</span>
+        <button type="submit" class="ticket__btn">Забронювати</button>
+        <span class="mono">13:00 · ЗАЛ 1</span>
+      </div>
+    </form>
+  </section>
+
+  <!-- ============ END CREDITS ============ -->
+  <section class="credits" id="credits">
+    <div class="credits__window">
+      <div class="credits__roll" id="roll">
+        <p class="credits__the">Далі буде…</p>
+        <dl>
+          <dt>Наречена</dt><dd>Анна</dd>
+          <dt>Наречений</dt><dd>Марк</dd>
+          <dt>Благословення</dt><dd>Наші батьки</dd>
+          <dt>Найкращі друзі</dt><dd>Ви знаєте, що це про вас</dd>
+          <dt>Фото</dt><dd>Неймовірний фотограф</dd>
+          <dt>Координаторка</dt><dd>Олена · +380 00 000 00 00</dd>
+          <dt>Особлива подяка</dt><dd>Вам — за те, що будете поруч</dd>
+        </dl>
+        <p class="credits__end">А <span>&</span> М</p>
+        <p class="mono">Жодне серце не постраждало під час зйомок</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
