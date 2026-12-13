@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анна & Марк — Лимонний сад · 19.06.2027</title>
+<meta name="description" content="Запрошуємо вас на наше весілля 19 червня 2027 року">
+<meta property="og:title" content="Анна & Марк — запрошення на весілля">
+<meta property="og:description" content="19 червня 2027. Вам лист — зламайте печатку.">
+<meta property="og:image" content="../assets/photos/walk-together-sm.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-locked">
+
+<!-- ================= INTRO: olive envelope ================= -->
+<div class="intro" id="intro">
+  <p class="intro__top">Вам лист від Анни та Марка</p>
+  <div class="env" id="env">
+    <div class="env__back"></div>
+    <div class="env__card">
+      <div data-sprig="color" class="env__card-sprig"></div>
+      <p class="script gold">А&М</p>
+      <p class="env__card-date">19 · 06 · 2027</p>
+    </div>
+    <div class="env__pocket"></div>
+    <div class="env__flap" id="flap">
+      <div class="env__flap-front"></div>
+      <div class="env__flap-back" id="liner"></div>
+    </div>
+    <button class="seal" id="seal" aria-label="Зламати печатку й відкрити запрошення"></button>
+  </div>
+  <p class="intro__hint">Зламайте печатку</p>
+</div>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <canvas class="petals" id="petals" aria-hidden="true"></canvas>
+    <div class="hero__sprig hero__sprig--tl" data-sprig="color"></div>
+    <div class="hero__sprig hero__sprig--br" data-sprig="color"></div>
+    <div class="hero__inner">
+      <div class="ornament" data-sprig="line" data-draw="intro"></div>
+      <h1 class="hero__names">
+        <span class="hero__name">Анна</span>
+        <span class="hero__mono"><i></i><b class="gold">А&amp;М</b><i></i></span>
+        <span class="hero__name">Марк</span>
+      </h1>
+      <p class="hero__sub">Запрошуємо на наше весілля</p>
+      <div class="hero__date"><i></i><span>19 · 06 · 2027</span><i></i></div>
+      <p class="hero__place">Київ · Церква Святої Трійці · Ресторан «Білий сад»</p>
+    </div>
+  </section>
+
+  <!-- ================= STORY on silk ================= -->
+  <section class="story">
+    <div class="story__head">
+      <div class="ornament ornament--light" data-sprig="line" data-draw="scroll"></div>
+      <h2 class="script story__title">Про нашу любов</h2>
+      <div class="heart-line"><i></i><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-8.8C1.6 8 3.6 4.5 7 4.5c2 0 3.4 1.2 4.1 2.3.7-1.1 2.1-2.3 4.1-2.3 3.4 0 5.4 3.5 4 6.7C19 15.6 12 20 12 20z"/></svg><i></i></div>
+      <p class="story__text">Наша історія почалася з простого «привіт», а стала найважливішою історією нашого життя. Тепер ми готові відкрити новий розділ — і хочемо, щоб ви були поруч, коли ми перегорнемо сторінку.</p>
+    </div>
+    <div class="collage">
+      <figure class="torn tape c1" data-speed="-60"><img src="../assets/photos/portrait-gaze.jpg" alt="" loading="lazy"></figure>
+      <figure class="torn tape c2" data-speed="40"><img src="../assets/photos/hands-touch-v.jpg" alt="" loading="lazy"></figure>
+      <figure class="torn tape c3" data-speed="-20"><img src="../assets/photos/walk-away.jpg" alt="" loading="lazy"></figure>
+      <figure class="torn tape c4" data-speed="70"><img src="../assets/photos/hands-arm.jpg" alt="" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- ================= ARC: medallions + countdown ================= -->
+  <section class="arc" id="arc">
+    <div class="arc__disc" id="arcDisc">
+      <div class="arc__content">
+        <div class="ornament" data-sprig="line" data-draw="scroll"></div>
+        <h2 class="caps-title gold">Головний день</h2>
+        <p class="caps-sub"><i></i>дата · монограма · час<i></i></p>
+        <div class="medals">
+          <div class="medal medal--lemon"><div data-sprig="color"></div><span>19 червня</span></div>
+          <div class="medal medal--olive"><b><em class="script gold">А&amp;М</em></b><span>2027</span></div>
+          <div class="medal medal--seal"><div class="medal__seal" data-seal="13:00"></div><span>початок</span></div>
+        </div>
+        <div class="count" id="countdown">
+          <div><b data-unit="days">000</b><span>днів</span></div>
+          <div><b data-unit="hours">00</b><span>годин</span></div>
+          <div><b data-unit="minutes">00</b><span>хвилин</span></div>
+          <div><b data-unit="seconds">00</b><span>секунд</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROGRAMME as a menu card ================= -->
+  <section class="linen programme">
+    <article class="menu torn" id="menu">
+      <div class="menu__sprig menu__sprig--t" data-sprig="color"></div>
+      <h2 class="script gold menu__title">Програма</h2>
+      <div class="rule"></div>
+      <div class="menu__block reveal">
+        <h3><i></i>Церемонія<i></i></h3>
+        <p><b>13:00</b> Вінчання у церкві Святої Трійці</p>
+        <p><b>14:30</b> Привітання молодят і спільні фото</p>
+      </div>
+      <div class="menu__block reveal">
+        <h3><i></i>Святкування<i></i></h3>
+        <p><b>16:30</b> Аперитив у саду і жива музика</p>
+        <p><b>17:30</b> Святкова вечеря</p>
+        <p><b>20:00</b> Перший танець і лимонний торт</p>
+      </div>
+      <div class="menu__block reveal">
+        <h3><i></i>Завершення<i></i></h3>
+        <p><b>22:00</b> Вогні, обійми і дорога додому</p>
+      </div>
+      <div class="menu__sprig menu__sprig--b" data-sprig="color"></div>
+    </article>
+  </section>
+
+  <!-- ================= DRESS CODE: palette cards ================= -->
+  <section class="palette-sec" id="palette">
+    <div class="ornament ornament--light" data-sprig="line" data-draw="scroll"></div>
+    <h2 class="caps-title caps-title--light">Палітра свята</h2>
+    <p class="palette-sec__lead">Будемо вдячні, якщо ваші образи підтримають ці відтінки. Білий — тільки для нареченої.</p>
+    <div class="cards">
+      <div class="pcard" style="--bg:#4B5641;--fg:#efe6d0"><p>Глибокий<br>оливковий</p><small>#4B5641</small><div data-sprig="line" class="pcard__art"></div></div>
+      <div class="pcard" style="--bg:#FFF9F0;--fg:#3a3f2c"><div data-sprig="color" class="pcard__art pcard__art--top"></div><p>Молочний</p><small>#FFF9F0</small></div>
+      <div class="pcard" style="--bg:#8A9A78;--fg:#f4efe0"><p>Шавлієвий</p><small>#8A9A78</small><div data-sprig="line" class="pcard__art"></div></div>
+      <div class="pcard" style="--bg:#C7A56A;--fg:#3a3420"><div data-sprig="line" class="pcard__art pcard__art--top"></div><p>Золотистий<br>шампань</p><small>#C7A56A</small></div>
+    </div>
+  </section>
+
+  <!-- ================= LOCATION ================= -->
+  <section class="place">
+    <figure class="torn tape place__img"><img src="../assets/photos/walk-together.jpg" alt="" loading="lazy"></figure>
+    <div class="place__text">
+      <p class="caps-sub caps-sub--left">Де ми зустрінемось</p>
+      <h2 class="script gold place__title">Локація</h2>
+      <div class="venue reveal">
+        <h3>Церемонія · 13:00</h3>
+        <p>Церква Святої Трійці<br>вул. Соборна, 1, Київ</p>
+        <a class="btn" href="https://maps.google.com/?q=Kyiv" target="_blank" rel="noopener">Маршрут</a>
+      </div>
+      <div class="venue reveal">
+        <h3>Святкування · 16:30</h3>
+        <p>Ресторан «Білий сад»<br>вул. Паркова, 12, Київ</p>
+        <a class="btn" href="https://maps.google.com/?q=Kyiv" target="_blank" rel="noopener">Маршрут</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RSVP → place card ================= -->
+  <section class="linen rsvp" id="rsvp">
+    <div class="rsvp__paper torn" id="rsvpPaper">
+      <div class="ornament" data-sprig="line" data-draw="scroll"></div>
+      <h2 class="caps-title gold">Анкета гостя</h2>
+      <p class="caps-sub"><i></i>до 1 травня 2027<i></i></p>
+      <form id="rsvp-form" class="form">
+        <label class="field"><span>Ваше ім'я</span><input name="name" required autocomplete="name"></label>
+        <div class="choice" role="radiogroup" aria-label="Присутність">
+          <label><input type="radio" name="attend" value="yes" required><span>Із радістю буду</span></label>
+          <label><input type="radio" name="attend" value="no"><span>На жаль, не зможу</span></label>
+        </div>
+        <label class="field"><span>Скільки вас буде</span>
+          <select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+        </label>
+        <label class="field"><span>Побажання до меню</span><input name="note" placeholder="вегетаріанське, алергії…"></label>
+        <button class="btn btn--solid" type="submit">Надіслати</button>
+      </form>
+    </div>
+
+    <div class="placecard" id="placecard" hidden>
+      <div class="placecard__fold"></div>
+      <div class="placecard__face">
+        <div class="placecard__sprig placecard__sprig--l" data-sprig="color"></div>
+        <div class="placecard__sprig placecard__sprig--r" data-sprig="color"></div>
+        <p class="script gold placecard__name" id="pcName">Гість</p>
+        <p class="placecard__table"><i></i><span id="pcText">ваше місце чекає</span><i></i></p>
+      </div>
+      <p class="placecard__note">Дякуємо! Ми підготуємо для вас місце за столом.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__seal" data-seal="А&М"></div>
+    <p class="caps-title gold">Анна & Марк</p>
+    <p class="caps-sub caps-sub--light"><i></i>19 · 06 · 2027<i></i></p>
+  </footer>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
