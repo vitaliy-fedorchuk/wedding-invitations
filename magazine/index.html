@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анна & Марк — Випуск 01. Весілля</title>
+<meta name="description" content="Запрошуємо вас на наше весілля 19 червня 2027 року">
+<meta property="og:title" content="Анна & Марк — Випуск 01. Весілля">
+<meta property="og:description" content="19.06.2027 — збережіть дату.">
+<meta property="og:image" content="../assets/photos/portrait-gaze-bw-sm.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;0,900;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__count"><span id="count">00</span>%</div>
+  <div class="loader__title">Анна &amp; Марк</div>
+</div>
+
+<header class="topbar">
+  <a href="#top" class="topbar__logo">А/М</a>
+  <span class="topbar__mid">Випуск 01 — Літо 2027</span>
+  <a href="#rsvp" class="topbar__cta">RSVP</a>
+</header>
+
+<main id="top">
+
+  <!-- ============ COVER ============ -->
+  <section class="cover">
+    <img class="cover__img" src="../assets/photos/portrait-gaze-bw.jpg" alt="Анна та Марк дивляться одне на одного серед колон">
+    <h1 class="cover__mast"><span>В</span><span>е</span><span>с</span><span>і</span><span>л</span><span>л</span><span>я</span></h1>
+
+    <div class="cover__line cover__line--l">
+      <p class="kicker">Ексклюзив</p>
+      <p class="cover__big">Анна<br><em>&amp;</em> Марк</p>
+      <p class="cover__small">кажуть «так» —<br>і кличуть вас</p>
+    </div>
+    <div class="cover__line cover__line--r">
+      <p class="kicker">Всередині</p>
+      <p class="cover__small">Програма дня<br>Де і коли<br>Дрес-код<br>Анкета гостя</p>
+    </div>
+    <div class="cover__bottom">
+      <div class="cover__date">19.06.27</div>
+      <div class="barcode"><i></i><span>0 190627 202701</span></div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Збережіть дату</span><b>✦</b><span>19 червня 2027</span><b>✦</b><span>Анна &amp; Марк</span><b>✦</b>
+      <span>Збережіть дату</span><b>✦</b><span>19 червня 2027</span><b>✦</b><span>Анна &amp; Марк</span><b>✦</b>
+    </div>
+  </div>
+
+  <!-- ============ EDITORIAL ============ -->
+  <section class="editorial">
+    <p class="kicker reveal">Слово від нас · стор. 02</p>
+    <blockquote class="pull reveal">«Ми вирішили провести це життя разом — і дуже хочемо, щоб цей день ви провели з нами»</blockquote>
+    <div class="cols reveal">
+      <p class="dropcap">Дорогі рідні та друзі! Ця сторінка — наше особисте запрошення для вас. Ми довго обирали слова, але найпростіші виявились найточнішими: ми одружуємось, і без вас цей день не буде повним.</p>
+      <p>Чекаємо вас у суботу, 19 червня 2027 року. Нижче — все, що потрібно знати: де ми зустрічаємось, як пройде день і про що ми вас попросимо. А на останній сторінці — коротка анкета. Будь ласка, заповніть її до 1 травня.</p>
+    </div>
+  </section>
+
+  <!-- ============ HORIZONTAL FILM ============ -->
+  <section class="film" id="film">
+    <div class="film__sticky">
+      <div class="film__head">
+        <p class="kicker">Фотоісторія · стор. 03</p>
+        <h2 class="h2">У русі</h2>
+      </div>
+      <div class="film__track" id="filmTrack">
+        <figure class="frame frame--wide"><img src="../assets/photos/blur-walk-h-bw.jpg" alt="" loading="lazy"><figcaption>01 — Крок назустріч</figcaption></figure>
+        <figure class="frame"><img src="../assets/photos/hands-reach-bw.jpg" alt="" loading="lazy"><figcaption>02 — Майже</figcaption></figure>
+        <figure class="frame"><img src="../assets/photos/blur-walk-v-bw.jpg" alt="" loading="lazy"><figcaption>03 — Разом</figcaption></figure>
+        <figure class="frame frame--wide"><img src="../assets/photos/blur-walk-h-bw-2.jpg" alt="" loading="lazy"><figcaption>04 — Сміх</figcaption></figure>
+        <figure class="frame"><img src="../assets/photos/hands-arm-bw.jpg" alt="" loading="lazy"><figcaption>05 — Поруч</figcaption></figure>
+        <figure class="frame"><img class="bw" src="../assets/photos/walk-away.jpg" alt="" loading="lazy"><figcaption>06 — Далі — разом</figcaption></figure>
+      </div>
+      <div class="film__progress"><i id="filmBar"></i></div>
+    </div>
+  </section>
+
+  <!-- ============ PROGRAMME ============ -->
+  <section class="programme">
+    <div class="sec-head reveal">
+      <p class="kicker">Розклад · стор. 04</p>
+      <h2 class="h2">Програма дня</h2>
+    </div>
+    <ol class="rows">
+      <li class="row reveal"><time>13:00</time><div><h3>Вінчання</h3><p>Церква Святої Трійці</p></div><span class="row__n">I</span></li>
+      <li class="row reveal"><time>15:00</time><div><h3>Привітання і фото</h3><p>Біля церкви</p></div><span class="row__n">II</span></li>
+      <li class="row reveal"><time>17:00</time><div><h3>Вечеря</h3><p>Ресторан «Білий сад»</p></div><span class="row__n">III</span></li>
+      <li class="row reveal"><time>20:00</time><div><h3>Перший танець і торт</h3><p>Тераса ресторану</p></div><span class="row__n">IV</span></li>
+    </ol>
+  </section>
+
+  <!-- ============ COUNTDOWN ============ -->
+  <section class="count">
+    <p class="kicker reveal">До головного дня залишилось</p>
+    <div class="count__grid reveal" id="countdown">
+      <div><b data-unit="days">000</b><span>днів</span></div>
+      <div><b data-unit="hours">00</b><span>год</span></div>
+      <div><b data-unit="minutes">00</b><span>хв</span></div>
+      <div><b data-unit="seconds">00</b><span>сек</span></div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATION ============ -->
+  <section class="where">
+    <div class="where__img reveal"><img src="../assets/photos/blur-walk-h-bw.jpg" alt="" loading="lazy"></div>
+    <div class="where__text">
+      <p class="kicker reveal">Локація · стор. 05</p>
+      <h2 class="h2 reveal">Де</h2>
+      <div class="addr reveal">
+        <h3>Церемонія</h3>
+        <p>Церква Святої Трійці<br>вул. Соборна, 1, Київ</p>
+        <a href="https://maps.google.com/?q=Kyiv" target="_blank" rel="noopener" class="arrow-link">Маршрут <span>↗</span></a>
+      </div>
+      <div class="addr reveal">
+        <h3>Святковий вечір</h3>
+        <p>Ресторан «Білий сад»<br>вул. Паркова, 12, Київ</p>
+        <a href="https://maps.google.com/?q=Kyiv" target="_blank" rel="noopener" class="arrow-link">Маршрут <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DRESS CODE ============ -->
+  <section class="dress">
+    <div class="dress__circles reveal"><i></i><i></i><i></i></div>
+    <div>
+      <p class="kicker reveal">Стиль · стор. 06</p>
+      <h2 class="h2 reveal">Монохром</h2>
+      <p class="reveal">Чорний, графітовий, сірий, молочний. Класичні силуети та мінімум принтів — щоб усі ми були в одній історії. Білий, будь ласка, залиште нареченій.</p>
+    </div>
+  </section>
+
+  <!-- ============ QUOTE PHOTO ============ -->
+  <section class="spread">
+    <img src="../assets/photos/blur-walk-v-bw.jpg" alt="" loading="lazy" class="spread__img">
+    <p class="spread__text reveal">Без поспіху.<br><em>Назавжди.</em></p>
+  </section>
+
+  <!-- ============ RSVP ============ -->
+  <section class="rsvp" id="rsvp">
+    <div class="sec-head reveal">
+      <p class="kicker">Анкета · стор. 07</p>
+      <h2 class="h2">Ви будете?</h2>
+      <p class="muted">Відповідь до 1 травня 2027</p>
+    </div>
+    <form class="form reveal" id="rsvp-form">
+      <div class="toggle" role="radiogroup" aria-label="Присутність">
+        <label><input type="radio" name="attend" value="yes" required><span>Так, з радістю</span></label>
+        <label><input type="radio" name="attend" value="no"><span>На жаль, ні</span></label>
+      </div>
+      <label class="field"><input type="text" name="name" placeholder=" " required autocomplete="name"><span>Ім'я та прізвище</span></label>
+      <label class="field"><input type="number" name="guests" min="1" max="6" value="1" placeholder=" "><span>Кількість гостей</span></label>
+      <label class="field"><input type="text" name="note" placeholder=" "><span>Побажання, алергії, пісня для танцполу</span></label>
+      <button type="submit" class="submit">Надіслати <span>→</span></button>
+    </form>
+    <div class="done" hidden>
+      <p class="h2"><em>Дякуємо.</em></p>
+      <p class="muted">Відповідь отримано. До зустрічі 19 червня.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p class="foot__big">А <em>&amp;</em> М</p>
+    <div class="foot__row"><span>Випуск 01</span><span>19.06.2027</span><span>Наклад: тільки для вас</span></div>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анна & Марк — запрошення на весілля</title>
+<meta name="description" content="Запрошуємо вас на наше весілля 19 червня 2027 року">
+<meta property="og:title" content="Анна & Марк — запрошення на весілля">
+<meta property="og:description" content="19 червня 2027. Для вас є особливий лист.">
+<meta property="og:image" content="../assets/photos/portrait-camera-sm.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-locked">
+
+<!-- ============ INTRO: ENVELOPE ============ -->
+<div class="intro" id="intro">
+  <p class="intro__hint">Для вас є особливий лист</p>
+
+  <div class="envelope" id="envelope">
+    <div class="envelope__back"></div>
+    <div class="envelope__letter">
+      <img src="../assets/photos/portrait-camera-sm.jpg" alt="">
+      <p class="envelope__names">Анна <span>&</span> Марк</p>
+      <p class="envelope__date">19 · 06 · 2027</p>
+    </div>
+    <div class="envelope__pocket"></div>
+    <div class="envelope__flap"></div>
+    <button class="seal" id="seal" aria-label="Відкрити лист">
+      <span>А<i>&</i>М</span>
+    </button>
+  </div>
+
+  <p class="intro__cta">Торкніться печатки, щоб відкрити</p>
+</div>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__photo reveal">
+      <img src="../assets/photos/portrait-camera.jpg" alt="Анна та Марк біля колонади">
+    </div>
+    <div class="hero__text">
+      <p class="eyebrow reveal">Запрошення на весілля</p>
+      <h1 class="script hero__names reveal">Анна <span>&</span> Марк</h1>
+      <div class="divider reveal"><span></span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.5.7-1.2 2.1-2.5 4.3-2.5 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg><span></span></div>
+      <p class="hero__date reveal">Субота, 19 червня 2027</p>
+      <a href="#rsvp" class="btn reveal">Підтвердити присутність</a>
+    </div>
+  </section>
+
+  <!-- ============ LETTER TEXT ============ -->
+  <section class="section letter-text">
+    <div class="paper reveal">
+      <p class="script letter-text__greet">Дорогі рідні та друзі!</p>
+      <p>Є дні, які хочеться прожити поруч із найближчими людьми. Для нас таким стане день, коли ми скажемо одне одному «так».</p>
+      <p>Ми будемо щасливі, якщо ви розділите з нами цю радість — помолитеся за нас, посмієтеся разом із нами та станете частиною нашої історії.</p>
+      <p class="letter-text__sign">З любов'ю,<br><span class="script">Анна & Марк</span></p>
+    </div>
+  </section>
+
+  <!-- ============ CALENDAR + COUNTDOWN ============ -->
+  <section class="section date">
+    <p class="eyebrow reveal">Зберігайте дату</p>
+    <h2 class="title reveal">Червень 2027</h2>
+    <div class="calendar reveal" id="calendar" aria-label="Календар: червень 2027, позначено 19 число"></div>
+
+    <div class="countdown reveal" id="countdown">
+      <div><b data-unit="days">000</b><span>днів</span></div>
+      <div><b data-unit="hours">00</b><span>годин</span></div>
+      <div><b data-unit="minutes">00</b><span>хвилин</span></div>
+      <div><b data-unit="seconds">00</b><span>секунд</span></div>
+    </div>
+  </section>
+
+  <!-- ============ PROGRAMME ============ -->
+  <section class="section programme">
+    <p class="eyebrow reveal">Як пройде день</p>
+    <h2 class="title reveal">Програма</h2>
+
+    <ol class="timeline">
+      <li class="reveal">
+        <time>13:00</time>
+        <svg viewBox="0 0 48 48"><circle cx="19" cy="28" r="11"/><circle cx="29" cy="28" r="11"/><path d="M21 9l3-4 3 4-3 4z"/></svg>
+        <h3>Церемонія вінчання</h3>
+        <p>Найважливіша мить дня. Просимо прийти за 15 хвилин до початку.</p>
+      </li>
+      <li class="reveal">
+        <time>15:00</time>
+        <svg viewBox="0 0 48 48"><path d="M8 16h32v22H8z"/><circle cx="24" cy="27" r="7"/><path d="M17 16l3-5h8l3 5"/></svg>
+        <h3>Привітання та фото</h3>
+        <p>Обійми, привітання і спільні фото з молодятами.</p>
+      </li>
+      <li class="reveal">
+        <time>17:00</time>
+        <svg viewBox="0 0 48 48"><path d="M14 6h10l-1 12a4 4 0 01-8 0zM19 22v16M14 38h10M28 10h10l-1 12a4 4 0 01-8 0zM33 26v12M28 38h10"/></svg>
+        <h3>Святковий вечір</h3>
+        <p>Вечеря, теплі слова, музика й танці до пізнього вечора.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ LOCATION ============ -->
+  <section class="section location">
+    <div class="location__card">
+      <div class="location__photo reveal"><img src="../assets/photos/walk-together.jpg" alt="" loading="lazy"></div>
+      <div class="location__info">
+        <p class="eyebrow reveal">Де</p>
+        <h2 class="title reveal">Місце святкування</h2>
+        <div class="place reveal">
+          <h3>Церемонія</h3>
+          <p>Церква Святої Трійці<br>вул. Соборна, 1, м. Київ</p>
+          <a class="link" href="https://maps.google.com/?q=Kyiv" target="_blank" rel="noopener">Відкрити на мапі →</a>
+        </div>
+        <div class="place reveal">
+          <h3>Банкет</h3>
+          <p>Ресторан «Білий сад»<br>вул. Паркова, 12, м. Київ</p>
+          <a class="link" href="https://maps.google.com/?q=Kyiv" target="_blank" rel="noopener">Відкрити на мапі →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DRESS CODE ============ -->
+  <section class="section dress">
+    <p class="eyebrow reveal">Дрес-код</p>
+    <h2 class="title reveal">Ніжні відтінки</h2>
+    <p class="lead reveal">Будемо вдячні, якщо ви підтримаєте палітру нашого свята. Білий колір, будь ласка, залиште для нареченої.</p>
+    <ul class="swatches reveal">
+      <li style="--c:#efe6d8"><span>молочний</span></li>
+      <li style="--c:#d9c3ad"><span>пісочний</span></li>
+      <li style="--c:#c9a3a0"><span>пудровий</span></li>
+      <li style="--c:#9aa58c"><span>шавлія</span></li>
+      <li style="--c:#5b4a42"><span>шоколад</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section gallery">
+    <p class="eyebrow reveal">Трохи про нас</p>
+    <h2 class="title reveal">Моменти</h2>
+    <div class="polaroids">
+      <figure class="polaroid reveal" style="--r:-4deg"><img src="../assets/photos/portrait-gaze-sm.jpg" alt="" loading="lazy"><figcaption>погляд</figcaption></figure>
+      <figure class="polaroid reveal" style="--r:3deg"><img src="../assets/photos/hands-touch-v-sm.jpg" alt="" loading="lazy"><figcaption>дотик</figcaption></figure>
+      <figure class="polaroid reveal" style="--r:-2deg"><img src="../assets/photos/walk-away-sm.jpg" alt="" loading="lazy"><figcaption>разом далі</figcaption></figure>
+      <figure class="polaroid reveal" style="--r:5deg"><img src="../assets/photos/hands-arm-bw-sm.jpg" alt="" loading="lazy"><figcaption>поруч</figcaption></figure>
+      <figure class="polaroid reveal" style="--r:-5deg"><img src="../assets/photos/blur-walk-v-sm.jpg" alt="" loading="lazy"><figcaption>у русі</figcaption></figure>
+      <figure class="polaroid reveal" style="--r:2deg"><img src="../assets/photos/hands-reach-bw-sm.jpg" alt="" loading="lazy"><figcaption>назустріч</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ============ DETAILS ============ -->
+  <section class="section details">
+    <p class="eyebrow reveal">Кілька побажань</p>
+    <h2 class="title reveal">Деталі</h2>
+    <div class="details__grid">
+      <div class="detail reveal">
+        <h3>Подарунки</h3>
+        <p>Найкращий подарунок — ваша присутність. Якщо захочете більшого, ми будемо вдячні за внесок у наш сімейний бюджет.</p>
+      </div>
+      <div class="detail reveal">
+        <h3>Квіти</h3>
+        <p>Замість букетів просимо подарувати нам книгу з вашим побажанням на першій сторінці.</p>
+      </div>
+      <div class="detail reveal">
+        <h3>Контакти</h3>
+        <p>З будь-яких питань телефонуйте нашій координаторці Олені: <a href="tel:+380000000000">+380 00 000 00 00</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RSVP ============ -->
+  <section class="section rsvp" id="rsvp">
+    <div class="paper paper--form reveal">
+      <p class="eyebrow">Анкета гостя</p>
+      <h2 class="title">Чи будете ви з нами?</h2>
+      <p class="lead">Просимо відповісти до 1 травня 2027 року.</p>
+
+      <form class="form" id="rsvp-form">
+        <label class="field">
+          <span>Ваше ім'я та прізвище</span>
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+        <fieldset class="choice">
+          <legend>Присутність</legend>
+          <label><input type="radio" name="attend" value="yes" required> <span>Із радістю прийду</span></label>
+          <label><input type="radio" name="attend" value="no"> <span>На жаль, не зможу</span></label>
+        </fieldset>
+        <label class="field">
+          <span>Скільки гостей разом із вами</span>
+          <select name="guests">
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Побажання або алергії</span>
+          <textarea name="note" rows="3"></textarea>
+        </label>
+        <button class="btn" type="submit">Надіслати відповідь</button>
+      </form>
+      <div class="form-done" hidden>
+        <p class="script">Дякуємо!</p>
+        <p>Вашу відповідь отримано. Чекаємо на зустріч.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="monogram">А<i>&</i>М</div>
+    <p>19 · 06 · 2027</p>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
